@@ -17,7 +17,7 @@ reminds you to take breaks, and reviews the files you changed.
 إضافة لـ Claude Desktop ترتّب يومك في 3 إلى 5 مهام صغيرة،
 وتذكّرك بالراحة، وتراجع الملفات اللي غيّرتها.
 
-**$10 one-time · 10$ مرة وحدة** → [English](https://getrafeeq.netlify.app/en/?ref=ghp) · [العربية](https://getrafeeq.netlify.app/?ref=ghp)
+**US\$10 one-time · 10 دولار مرة وحدة** → [English](https://getrafeeq.netlify.app/en/?ref=ghp) · [العربية](https://getrafeeq.netlify.app/?ref=ghp)
 
 Details & install guide · التفاصيل وطريقة التثبيت: [hcintengage-ai/rafiq](https://github.com/hcintengage-ai/rafiq)
 
